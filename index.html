@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bildr: o seu amigo faz tudo</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topo">
+  <button class="logo" data-ir="inicio"><img class="pin" src="logo.png" alt="">Bildr</button>
+  <nav>
+    <button data-ir="inicio">Início</button>
+    <button data-ir="sim">Simulação</button>
+    <button data-ir="conversar">Conversar</button>
+    <button data-ir="nome">Nome da IA</button>
+    <button data-ir="planos">Planos</button>
+  </nav>
+  <button class="pilula" data-ir="sim">Experimentar</button>
+</header>
+
+<main>
+
+  <!-- TELA 1: INÍCIO -->
+  <section id="inicio" class="tela ativa">
+    <div class="hero">
+      <i class="bolha b1"></i><i class="bolha b2"></i>
+      <img class="mascote" src="logo.png" alt="Pinguim de óculos escuros, mascote da Bildr">
+      <h1>O seu amigo<br>faz tudo.</h1>
+      <p>A <b class="ia">Robin</b> é a IA que resolve o seu dia só com a voz: casa, banco, e-mails, carro e muito mais.</p>
+      <button class="busca" data-ir="sim">
+        <span>Diga: “<span class="ia">Robin</span>, bom dia!”</span><b>→</b>
+      </button>
+    </div>
+
+    <div class="grade">
+      <article class="vidro">
+        <h3>Conecta com tudo</h3>
+        <p>Se dá para conectar, a Robin resolve. Sem limites.</p>
+        <div class="chips">
+          <span>🏠 Casa</span><span>🏦 Banco</span><span>📧 E-mails</span>
+          <span>💬 Mensagens</span><span>🚗 Carro</span><span>E muito mais</span>
+        </div>
+      </article>
+      <article class="vidro">
+        <h3>Bildr Orb</h3>
+        <p>Uma esfera para a sua casa que atende pelo nome que você escolher. Vem no plano Gold.</p>
+      </article>
+      <article class="vidro">
+        <h3>Feito para quem faz de tudo</h3>
+        <p>Pensado para autônomos e para quem trabalha de casa, de 18 a 40 anos.</p>
+      </article>
+      <article class="vidro grande">
+        <div>
+          <h3>Dê o seu nome à sua IA</h3>
+          <p>A Robin é o nome padrão. Você escolhe como quer chamá-la.</p>
+        </div>
+        <button class="acao fit" data-ir="nome">Escolher o nome</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- TELA 2: SIMULAÇÃO -->
+  <section id="sim" class="tela">
+    <h2>Veja a <span class="ia">Robin</span> em ação</h2>
+    <p class="sub" id="cena"></p>
+    <div class="celular">
+      <div class="cab">
+        <div class="mini"></div>
+        <div><b class="ia">Robin</b><small>● Online</small></div>
+      </div>
+      <div id="chat"></div>
+      <div id="acoes"></div>
+    </div>
+    <button class="link" id="reiniciar">Reiniciar a simulação</button>
+  </section>
+
+  <!-- TELA: CONVERSAR (IA de verdade) -->
+  <section id="conversar" class="tela">
+    <h2>Pergunte o que quiser</h2>
+    <p class="sub">Pergunte sobre o dia, o app, contas e muito mais.</p>
+    <div class="celular">
+      <div class="cab"><div class="mini"></div><div><b class="ia">Robin</b><small>● Online</small></div></div>
+      <div id="msgs"></div>
+      <form id="form"><input id="pergunta" placeholder="Digite sua pergunta" autocomplete="off"><button class="enviar" aria-label="Enviar">→</button></form>
+    </div>
+  </section>
+
+  <!-- TELA 3: NOME DA IA -->
+  <section id="nome" class="tela">
+    <h2>Como você quer chamá-la?</h2>
+    <p class="sub">O nome vale para o app e para o Bildr Orb.</p>
+    <div class="vidro caixa">
+      <label for="campo">Nome da sua IA</label>
+      <input id="campo" maxlength="20" placeholder="Robin" autocomplete="off">
+      <button class="acao" id="salvar">Salvar nome</button>
+      <p id="ok"></p>
+    </div>
+  </section>
+
+  <!-- TELA 4: PLANOS -->
+  <section id="planos" class="tela">
+    <h2>Escolha o seu plano</h2>
+    <p class="sub">Comece de graça e conecte mais coisas quando quiser.</p>
+    <div class="planos">
+      <article class="vidro plano">
+        <h3>Básico</h3>
+        <div class="preco">Grátis</div>
+        <ul><li>Tarefas</li><li>Lembretes</li><li>Rotina</li></ul>
+      </article>
+      <article class="vidro plano">
+        <h3>Pro</h3>
+        <div class="preco">R$ 35<small>/mês</small></div>
+        <ul><li>Tudo do Básico</li><li>Banco e pagamento de contas por voz</li><li>E-mails e mensagens</li></ul>
+      </article>
+      <article class="vidro plano gold">
+        <span class="selo">Mais completo</span>
+        <h3>Gold</h3>
+        <div class="preco">R$ 57<small>/mês</small></div>
+        <ul><li>Tudo do Pro</li><li>Bildr Orb</li><li>Casa inteligente completa</li></ul>
+      </article>
+    </div>
+    <p class="extra">Para empresas há um plano sob medida, e bancos e marcas parceiras fazem parte do nosso modelo.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="vidro rodape">
+    <div><b>Bildr Tecnologia</b><small>O seu amigo faz tudo.</small></div>
+    <p>Fundador do site: Bruno Freitas. - E ite ad Ioseph!</p>
+  </div>
+</footer>
+
+<script src="respostas.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
